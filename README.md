@@ -1,16 +1,23 @@
-## Hi there 👋
+# Salut, moi c'est Benalia 👋
 
-<!--
-**benalia07/benalia07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je partage ici mes projets de développement et les technologies que j'utilise.
 
-Here are some ideas to get you started:
+## Compétences
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Langages :** C#, Java, SQL / T-SQL
+- **Web :** HTML, CSS
+
+## Projets sélectionnés
+
+- [Laboratory_Management](https://github.com/benalia07/Laboratory_Management) — projet de gestion de laboratoire en C#.
+- [LoginSignUpPage](https://github.com/benalia07/LoginSignUpPage) — projet Java autour d'une page de connexion et d'inscription.
+- [INV2](https://github.com/benalia07/INV2) — projet web utilisant CSS.
+- [VersionFInalGestionPersonnel](https://github.com/benalia07/VersionFInalGestionPersonnel) — projet C# de gestion du personnel.
+
+## Technologies
+
+`C#` · `Java` · `SQL / T-SQL` · `HTML` · `CSS`
+
+---
+
+N'hésitez pas à parcourir mes dépôts pour découvrir mes projets.
