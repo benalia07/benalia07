@@ -5,6 +5,7 @@ Je partage ici mes projets de développement et les technologies que j'utilise.
 ## Compétences
 
 - **Langages :** C#, Java, SQL / T-SQL
+- **Frameworks :** .NET Framework
 - **Web :** HTML, CSS
 
 ## Projets sélectionnés
@@ -16,7 +17,7 @@ Je partage ici mes projets de développement et les technologies que j'utilise.
 
 ## Technologies
 
-`C#` · `Java` · `SQL / T-SQL` · `HTML` · `CSS`
+`C#` · `Java` · `.NET Framework` · `SQL / T-SQL` · `HTML` · `CSS`
 
 ---
 
